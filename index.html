@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore the World</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar">
+        <div class="nav-logo">✦ WANDERLUST</div>
+        <ul class="nav-links">
+            <li><a href="#">Discover</a></li>
+            <li><a href="#">Journal</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#" class="nav-cta">Plan Trip</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Menu">&#9776;</button>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="birds">
+            <span class="bird b1">🕊</span>
+            <span class="bird b2">🕊</span>
+            <span class="bird b3">🕊</span>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Your Next Adventure Awaits</p>
+            <h1 class="hero-title">Explore the<br /><em>World</em></h1>
+            <p class="hero-sub">Discover the most beautiful places on Earth and embark on unforgettable adventures.</p>
+            <div class="hero-actions">
+                <a href="#categories" class="btn-primary">Start Exploring</a>
+                <button class="btn-ghost" id="watchFilmBtn">▶ Watch Film</button>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===================== STATS ===================== -->
+    <div class="stats-bar">
+        <div class="stat"><span class="stat-num">194</span><span class="stat-label">Countries</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">12K+</span><span class="stat-label">Adventures</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">50K</span><span class="stat-label">Travelers</span></div>
+    </div>
+
+    <!-- ===================== CATEGORIES ===================== -->
+    <section class="categories" id="categories">
+        <div class="section-header">
+            <p class="section-tag">Curated Escapes</p>
+            <h2 class="section-title">Where Will You <em>Go?</em></h2>
+        </div>
+
+        <div class="cards-grid">
+
+            <div class="card" data-color="#00b4d8">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80" alt="Beaches" class="card-img" />
+                    <div class="card-img-overlay"></div>
+                    <span class="card-tag">🌊 Coastal</span>
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title">Beaches</h3>
+                    <p class="card-desc">Relax on the most beautiful beaches with crystal clear waters and golden sands.</p>
+                    <a href="#" class="card-link explore-btn" data-place="beaches">Explore <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="card" data-color="#52b788">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80" alt="Mountains" class="card-img" />
+                    <div class="card-img-overlay"></div>
+                    <span class="card-tag">🏔 Alpine</span>
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title">Mountains</h3>
+                    <p class="card-desc">Experience the majestic beauty of towering peaks and breathtaking vistas.</p>
+                    <a href="#" class="card-link explore-btn" data-place="mountains">Explore <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="card" data-color="#e76f51">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80" alt="Cities" class="card-img" />
+                    <div class="card-img-overlay"></div>
+                    <span class="card-tag">🏙 Urban</span>
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title">Cities</h3>
+                    <p class="card-desc">Explore the vibrant life of the world's most famous cities and iconic landmarks.</p>
+                    <a href="#" class="card-link explore-btn" data-place="cities">Explore <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="card" data-color="#a8c686">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80" alt="Forests" class="card-img" />
+                    <div class="card-img-overlay"></div>
+                    <span class="card-tag">🌿 Wild</span>
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title">Forests</h3>
+                    <p class="card-desc">Immerse yourself in the tranquility and ancient mystery of lush forests.</p>
+                    <a href="#" class="card-link explore-btn" data-place="forests">Explore <span>→</span></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================== FEATURED ===================== -->
+    <section class="featured">
+        <div class="featured-img-col">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=900&q=80" alt="Featured Destination" />
+            <div class="featured-badge">✦ Editor's Pick 2025</div>
+        </div>
+        <div class="featured-text-col">
+            <p class="section-tag">Destination Spotlight</p>
+            <h2 class="section-title">The Swiss<br /><em>Alps</em></h2>
+            <p class="featured-body">Nestled between emerald valleys and snow-capped summits, the Swiss Alps offer an unrivaled blend of natural grandeur and cozy alpine villages. Hike glacial trails, ski powder slopes, and unwind in centuries-old chalets.</p>
+            <ul class="featured-perks">
+                <li>⛷ World-class ski resorts</li>
+                <li>🥾 300+ hiking trails</li>
+                <li>🍫 Legendary Swiss cuisine</li>
+            </ul>
+            <a href="#" class="btn-primary">View Itinerary</a>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIAL ===================== -->
+    <section class="testimonial">
+        <div class="testimonial-inner">
+
+            <p class="testimonial-quote">
+                "Every trip curated by Wanderlust has been flawlessly magical. The Alps itinerary changed my life."
+            </p>
+
+            <div class="testimonial-author">
+                <img src="data:image/jpeg;base64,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" alt="Sneha Nagaraj">
+
+                <div>
+                    <strong>Sneha Nagaraj</strong>
+                    <span>Frontend Developer</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <p class="footer-logo">✦ WANDERLUST</p>
+                <p class="footer-tagline">Crafting journeys worth remembering since 2015.</p>
+            </div>
+            <div class="footer-links-group">
+                <h4>Explore</h4>
+                <a href="#">Beaches</a><a href="#">Mountains</a><a href="#">Cities</a><a href="#">Forests</a>
+            </div>
+            <div class="footer-links-group">
+                <h4>Company</h4>
+                <a href="#">About Us</a><a href="#">Careers</a><a href="#">Press</a><a href="#">Contact</a>
+            </div>
+            <div class="footer-links-group">
+                <h4>Follow</h4>
+                <a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">YouTube</a><a href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Wanderlust. All rights reserved.</p>
+            <p>Privacy · Terms · Cookies</p>
+        </div>
+    </footer>
+
+
+    <!-- ====================================================
+       EXPLORE MODAL
+  ==================================================== -->
+    <div class="modal-backdrop" id="exploreBackdrop">
+        <div class="explore-modal" id="exploreModal" role="dialog" aria-modal="true">
+            <button class="modal-close" id="exploreClose">✕</button>
+
+            <div class="em-hero">
+                <img id="emHeroImg" src="" alt="" class="em-hero-img" />
+                <div class="em-hero-overlay"></div>
+                <div class="em-hero-text">
+                    <span id="emTag" class="em-tag"></span>
+                    <h2 id="emTitle" class="em-title"></h2>
+                    <p id="emSubtitle" class="em-subtitle"></p>
+                </div>
+            </div>
+
+            <div class="em-body">
+                <div class="em-facts">
+                    <div class="em-fact" id="emFact1"></div>
+                    <div class="em-fact" id="emFact2"></div>
+                    <div class="em-fact" id="emFact3"></div>
+                    <div class="em-fact" id="emFact4"></div>
+                </div>
+
+                <div class="em-section">
+                    <h3 class="em-section-title">About</h3>
+                    <p id="emDesc" class="em-desc"></p>
+                </div>
+
+                <div class="em-section">
+                    <h3 class="em-section-title">Top Destinations</h3>
+                    <div class="em-spots" id="emSpots"></div>
+                </div>
+
+                <div class="em-section">
+                    <h3 class="em-section-title">Experiences</h3>
+                    <ul class="em-activities" id="emActivities"></ul>
+                </div>
+
+                <div class="em-section">
+                    <h3 class="em-section-title">Best Time to Visit</h3>
+                    <p id="emBestTime" class="em-desc"></p>
+                </div>
+
+                <button class="btn-primary em-cta">Book This Adventure</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal-backdrop" id="videoBackdrop">
+        <div class="video-modal" id="videoModal" role="dialog" aria-modal="true">
+            <button class="modal-close" id="videoClose">✕</button>
+            <div class="video-wrap">
+                <iframe id="videoFrame" src="" title="Wanderlust – Explore the World" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                </iframe>
+            </div>
+            <p class="video-caption">✦ Wanderlust — Explore the World</p>
+        </div>
+    </div>
+
+
+    <!-- ===================== SCRIPTS ===================== -->
+    <script>
+        const places = {
+            beaches: {
+                tag: "🌊 Coastal Escapes",
+                title: "Beaches",
+                subtitle: "Sun, Sand & Serenity",
+                color: "#00b4d8",
+                heroImg: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
+                facts: [{
+                        icon: "🌡",
+                        label: "Avg Temp",
+                        value: "28°C"
+                    },
+                    {
+                        icon: "✈️",
+                        label: "Top Region",
+                        value: "SE Asia"
+                    },
+                    {
+                        icon: "📅",
+                        label: "Peak Season",
+                        value: "Nov – Mar"
+                    },
+                    {
+                        icon: "💰",
+                        label: "Budget",
+                        value: "$$"
+                    },
+                ],
+                desc: "From the powdery white sands of the Maldives to the dramatic volcanic shores of Hawaii, beach destinations offer an unmatched blend of relaxation and adventure. Dive into crystal-clear lagoons, snorkel among vibrant coral reefs, or simply watch the sunset from a hammock. Every beach tells a different story — some wild and untamed, others luxuriously serene.",
+                spots: [{
+                        name: "Maldives",
+                        img: "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=400&q=80"
+                    },
+                    {
+                        name: "Bali, Indonesia",
+                        img: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=400&q=80"
+                    },
+                    {
+                        name: "Santorini, Greece",
+                        img: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=400&q=80"
+                    },
+                    {
+                        name: "Phuket, Thailand",
+                        img: "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?w=400&q=80"
+                    },
+                ],
+                activities: ["🤿 Snorkeling & Scuba Diving", "🏄 Surfing & Water Sports", "🚣 Kayaking through sea caves", "🐢 Sea turtle spotting", "🍹 Beachside dining at sunset", "🏝 Island hopping tours"],
+                bestTime: "November through March offers the driest, sunniest weather across most tropical beach destinations. Southeast Asian islands like Bali and Phuket are at their best, while the Maldives enjoys perfect visibility for diving.",
+            },
+            mountains: {
+                tag: "🏔 Alpine Adventures",
+                title: "Mountains",
+                subtitle: "Peak Experiences, Lasting Memories",
+                color: "#52b788",
+                heroImg: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=85",
+                facts: [{
+                        icon: "🌡",
+                        label: "Avg Temp",
+                        value: "8°C"
+                    },
+                    {
+                        icon: "✈️",
+                        label: "Top Region",
+                        value: "Swiss Alps"
+                    },
+                    {
+                        icon: "📅",
+                        label: "Peak Season",
+                        value: "Jun – Sep"
+                    },
+                    {
+                        icon: "💰",
+                        label: "Budget",
+                        value: "$$$"
+                    },
+                ],
+                desc: "Mountains are the ultimate frontier — majestic, humbling, and endlessly rewarding. Whether you're trekking through the Himalayas, skiing pristine powder in the Swiss Alps, or road-tripping through Patagonia's jagged peaks, mountain destinations offer an unrivalled sense of perspective and freedom. The air is crisper, the skies wider, and the silence profound.",
+                spots: [{
+                        name: "Sakleshpura",
+                        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJipAHbjrPgI0-j9wbKtq0fxwVKV4kWUX9Ok5lRmaNXg&s=10"
+                    },
+                    {
+                        name: "Madikeri",
+                        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeB7sTog0N9Wb7H7pRSmY7Zkx5PRFTFnPnC1uUXjG6yQ&s=10"
+                    },
+                    {
+                        name: "Patagonia, Chile",
+                        img: "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=400&q=80"
+                    },
+                    {
+                        name: "Dolomites, Italy",
+                        img: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=400&q=80"
+                    },
+                ],
+                activities: ["🥾 Multi-day trekking", "⛷ Skiing & snowboarding", "🧗 Rock climbing routes", "🚵 Mountain biking trails", "🦅 Paragliding over valleys", "🏕 Wild camping under stars"],
+                bestTime: "June to September is ideal for summer hiking and trekking. For skiing, December through March brings the best snowfall. Spring offers dramatic wildflower blooms in alpine meadows.",
+            },
+            cities: {
+                tag: "🏙 Urban Exploration",
+                title: "Cities",
+                subtitle: "Culture, History & Electric Energy",
+                color: "#e76f51",
+                heroImg: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1200&q=85",
+                facts: [{
+                        icon: "🌡",
+                        label: "Avg Temp",
+                        value: "18°C"
+                    },
+                    {
+                        icon: "✈️",
+                        label: "Top Region",
+                        value: "Europe & Asia"
+                    },
+                    {
+                        icon: "📅",
+                        label: "Peak Season",
+                        value: "Apr – Jun"
+                    },
+                    {
+                        icon: "💰",
+                        label: "Budget",
+                        value: "$$$"
+                    },
+                ],
+                desc: "The world's great cities are living museums — every street corner holds a story, every neighbourhood a new world. From the romantic boulevards of Paris to the neon-lit alleyways of Tokyo, urban travel offers the richest concentration of culture, cuisine, art, and human connection. Wander ancient markets, dine in Michelin-starred restaurants, and lose yourself in world-class museums.",
+                spots: [{
+                        name: "Paris, France",
+                        img: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400&q=80"
+                    },
+                    {
+                        name: "Tokyo, Japan",
+                        img: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400&q=80"
+                    },
+                    {
+                        name: "New York, USA",
+                        img: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=400&q=80"
+                    },
+                    {
+                        name: "Barcelona, Spain",
+                        img: "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=400&q=80"
+                    },
+                ],
+                activities: ["🏛 Museums & galleries", "🍜 Street food & fine dining tours", "🎭 Theatre & live music", "🚴 Cycling city neighbourhoods", "📸 Architecture photography", "🛍 Local market shopping"],
+                bestTime: "Spring (April–June) is perfect for most European cities — mild weather, blooming parks, and fewer crowds than summer. Tokyo shines in late March for cherry blossoms. New York is stunning in September and October.",
+            },
+            forests: {
+                tag: "🌿 Wild Retreats",
+                title: "Forests",
+                subtitle: "Ancient, Untamed & Deeply Healing",
+                color: "#a8c686",
+                heroImg: "https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=85",
+                facts: [{
+                        icon: "🌡",
+                        label: "Avg Temp",
+                        value: "16°C"
+                    },
+                    {
+                        icon: "✈️",
+                        label: "Top Region",
+                        value: "Amazon / Pacific NW"
+                    },
+                    {
+                        icon: "📅",
+                        label: "Peak Season",
+                        value: "May – Oct"
+                    },
+                    {
+                        icon: "💰",
+                        label: "Budget",
+                        value: "$"
+                    },
+                ],
+                desc: "Step into a world of ancient giants, dappled light, and cathedral silence. Forests cover a third of our planet and hold more life per square metre than almost anywhere else on Earth. From the Amazon's staggering biodiversity to the mystical redwood groves of California, forest travel reconnects you with something primal. Practice forest bathing, spot rare wildlife, and breathe air laden with phytoncides.",
+                spots: [{
+                        name: "Amazon Rainforest",
+                        img: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=400&q=80"
+                    },
+                    {
+                        name: "Redwoods, California",
+                        img: "https://images.unsplash.com/photo-1448375240586-882707db888b?w=400&q=80"
+                    },
+                    {
+                        name: "Black Forest, Germany",
+                        img: "https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=400&q=80"
+                    },
+                    {
+                        name: "Daintree, Australia",
+                        img: "https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=400&q=80"
+                    },
+                ],
+                activities: ["🌲 Forest bathing (Shinrin-yoku)", "🐦 Bird watching & wildlife trails", "🏕 Wilderness camping", "🍄 Foraging guided walks", "🚵 Trail running & mountain biking", "📷 Nature & macro photography"],
+                bestTime: "May through October offers the best conditions across temperate forests in North America and Europe. Rainforests are accessible year-round, though the Amazon's dry season (June–November) makes river travel easier.",
+            },
+        };
+
+        // Explore Modal
+        const exploreBackdrop = document.getElementById('exploreBackdrop');
+        const exploreModal = document.getElementById('exploreModal');
+        const exploreClose = document.getElementById('exploreClose');
+
+        function openExploreModal(key) {
+            const d = places[key];
+            if (!d) return;
+            document.getElementById('emHeroImg').src = d.heroImg;
+            document.getElementById('emTag').textContent = d.tag;
+            document.getElementById('emTitle').textContent = d.title;
+            document.getElementById('emSubtitle').textContent = d.subtitle;
+            exploreModal.style.setProperty('--place-color', d.color);
+            d.facts.forEach((f, i) => {
+                document.getElementById('emFact' + (i + 1)).innerHTML =
+                    `<span class="ef-icon">${f.icon}</span><span class="ef-val">${f.value}</span><span class="ef-lbl">${f.label}</span>`;
+            });
+            document.getElementById('emDesc').textContent = d.desc;
+            document.getElementById('emSpots').innerHTML = d.spots.map(s =>
+                `<div class="em-spot"><img src="${s.img}" alt="${s.name}" loading="lazy"/><span>${s.name}</span></div>`
+            ).join('');
+            document.getElementById('emActivities').innerHTML = d.activities.map(a => `<li>${a}</li>`).join('');
+            document.getElementById('emBestTime').textContent = d.bestTime;
+            exploreBackdrop.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            exploreModal.scrollTop = 0;
+        }
+
+        function closeExploreModal() {
+            exploreBackdrop.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        document.querySelectorAll('.explore-btn').forEach(btn => {
+            btn.addEventListener('click', e => {
+                e.preventDefault();
+                openExploreModal(btn.dataset.place);
+            });
+        });
+        exploreClose.addEventListener('click', closeExploreModal);
+        exploreBackdrop.addEventListener('click', e => {
+            if (e.target === exploreBackdrop) closeExploreModal();
+        });
+
+        // Video Modal
+        const videoBackdrop = document.getElementById('videoBackdrop');
+        const videoFrame = document.getElementById('videoFrame');
+
+        function openVideoModal() {
+            // Beautiful scenic travel reel (public YouTube)
+            videoFrame.src = 'https://www.youtube.com/embed/RK1K2bCg4J8?autoplay=1&rel=0&modestbranding=1';
+            videoBackdrop.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeVideoModal() {
+            videoFrame.src = '';
+            videoBackdrop.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('watchFilmBtn').addEventListener('click', openVideoModal);
+        document.getElementById('videoClose').addEventListener('click', closeVideoModal);
+        videoBackdrop.addEventListener('click', e => {
+            if (e.target === videoBackdrop) closeVideoModal();
+        });
+
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') {
+                closeExploreModal();
+                closeVideoModal();
+            }
+        });
+    </script>
+</body>
+
+</html>
